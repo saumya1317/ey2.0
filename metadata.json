@@ -1,0 +1,8 @@
+{
+  "name": "Loner Loan System",
+  "description": "A React-based simulation of a multi-agent loan processing system using Google Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
